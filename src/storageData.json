@@ -1,0 +1,1870 @@
+[
+  {
+    "position": {
+      "x": 75,
+      "y": 70,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 71,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 72,
+      "z": -31
+    },
+    "items": [
+      {
+        "slot": 0,
+        "name": "sandstone",
+        "count": 64
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 73,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 74,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 69,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 75,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 68,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 76,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 68,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 76,
+      "z": -31
+    },
+    "items": [
+      {
+        "slot": 0,
+        "name": "dirt",
+        "count": 64
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 69,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 75,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 70,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 71,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 72,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 73,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 74,
+      "z": -31
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 70,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 71,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 72,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 73,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 74,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 69,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 75,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 68,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 76,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 68,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 76,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 69,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 75,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 70,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 71,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 72,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 73,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 74,
+      "z": -30
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 70,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 71,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 72,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 73,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 74,
+      "z": -29
+    },
+    "items": [
+      {
+        "slot": 1,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 2,
+        "name": "dripstone_block",
+        "count": 49
+      },
+      {
+        "slot": 3,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 9,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 10,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 11,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 13,
+        "name": "dripstone_block",
+        "count": 2
+      },
+      {
+        "slot": 18,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 19,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 27,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 28,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 29,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 33,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 37,
+        "name": "dripstone_block",
+        "count": 1
+      },
+      {
+        "slot": 38,
+        "name": "dripstone_block",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 69,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 75,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 68,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 76,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 68,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 76,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 69,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 75,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 70,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 71,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 72,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 73,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 74,
+      "z": -29
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 70,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 71,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 72,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 73,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 74,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 69,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 75,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 68,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 76,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 68,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 76,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 69,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 75,
+      "z": -28
+    },
+    "items": [
+      {
+        "slot": 0,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 4,
+        "name": "spruce_door",
+        "count": 1
+      },
+      {
+        "slot": 8,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 9,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 10,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 13,
+        "name": "spruce_door",
+        "count": 1
+      },
+      {
+        "slot": 17,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 18,
+        "name": "spruce_door",
+        "count": 6
+      },
+      {
+        "slot": 20,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 22,
+        "name": "spruce_door",
+        "count": 1
+      },
+      {
+        "slot": 25,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 27,
+        "name": "spruce_door",
+        "count": 6
+      },
+      {
+        "slot": 28,
+        "name": "spruce_door",
+        "count": 6
+      },
+      {
+        "slot": 29,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 30,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 31,
+        "name": "spruce_door",
+        "count": 1
+      },
+      {
+        "slot": 34,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 35,
+        "name": "spruce_door",
+        "count": 6
+      },
+      {
+        "slot": 37,
+        "name": "spruce_door",
+        "count": 6
+      },
+      {
+        "slot": 39,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 40,
+        "name": "oak_trapdoor",
+        "count": 1
+      },
+      {
+        "slot": 43,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 44,
+        "name": "spruce_door",
+        "count": 6
+      },
+      {
+        "slot": 46,
+        "name": "spruce_door",
+        "count": 6
+      },
+      {
+        "slot": 47,
+        "name": "spruce_door",
+        "count": 6
+      },
+      {
+        "slot": 48,
+        "name": "spruce_door",
+        "count": 6
+      },
+      {
+        "slot": 49,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 51,
+        "name": "birch_stairs",
+        "count": 4
+      },
+      {
+        "slot": 52,
+        "name": "spruce_door",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 70,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 71,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 72,
+      "z": -28
+    },
+    "items": [
+      {
+        "slot": 0,
+        "name": "oak_log",
+        "count": 64
+      },
+      {
+        "slot": 1,
+        "name": "oak_trapdoor",
+        "count": 63
+      },
+      {
+        "slot": 2,
+        "name": "spruce_log",
+        "count": 4
+      },
+      {
+        "slot": 7,
+        "name": "dirt",
+        "count": 64
+      },
+      {
+        "slot": 8,
+        "name": "dirt",
+        "count": 64
+      },
+      {
+        "slot": 9,
+        "name": "dirt",
+        "count": 64
+      },
+      {
+        "slot": 10,
+        "name": "dirt",
+        "count": 64
+      },
+      {
+        "slot": 11,
+        "name": "dirt",
+        "count": 64
+      },
+      {
+        "slot": 12,
+        "name": "dirt",
+        "count": 64
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 73,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 74,
+      "z": -28
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 70,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 71,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 72,
+      "z": -27
+    },
+    "items": [
+      {
+        "slot": 8,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 10,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 11,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 12,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 13,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 14,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 15,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 17,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 19,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 20,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 23,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 24,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 25,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 26,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 28,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 29,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 30,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 31,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 32,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 34,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 35,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 36,
+        "name": "stripped_birch_wood",
+        "count": 1
+      },
+      {
+        "slot": 37,
+        "name": "stripped_birch_wood",
+        "count": 3
+      },
+      {
+        "slot": 38,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 39,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 40,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 42,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 43,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 47,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 48,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 50,
+        "name": "stripped_birch_wood",
+        "count": 2
+      },
+      {
+        "slot": 51,
+        "name": "stripped_birch_wood",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 73,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 74,
+      "z": -27
+    },
+    "items": [
+      {
+        "slot": 8,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 15,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 16,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 17,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 22,
+        "name": "oak_trapdoor",
+        "count": 5
+      },
+      {
+        "slot": 23,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 24,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 29,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 30,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 31,
+        "name": "oak_trapdoor",
+        "count": 5
+      },
+      {
+        "slot": 32,
+        "name": "oak_trapdoor",
+        "count": 1
+      },
+      {
+        "slot": 33,
+        "name": "oak_trapdoor",
+        "count": 1
+      },
+      {
+        "slot": 37,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 38,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 42,
+        "name": "oak_trapdoor",
+        "count": 1
+      },
+      {
+        "slot": 43,
+        "name": "oak_trapdoor",
+        "count": 1
+      },
+      {
+        "slot": 44,
+        "name": "oak_trapdoor",
+        "count": 1
+      },
+      {
+        "slot": 45,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 46,
+        "name": "oak_trapdoor",
+        "count": 4
+      },
+      {
+        "slot": 53,
+        "name": "oak_trapdoor",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 69,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 75,
+      "z": -27
+    },
+    "items": [
+      {
+        "slot": 9,
+        "name": "birch_stairs",
+        "count": 1
+      },
+      {
+        "slot": 10,
+        "name": "birch_stairs",
+        "count": 1
+      },
+      {
+        "slot": 19,
+        "name": "birch_stairs",
+        "count": 1
+      },
+      {
+        "slot": 20,
+        "name": "birch_stairs",
+        "count": 1
+      },
+      {
+        "slot": 29,
+        "name": "birch_stairs",
+        "count": 1
+      },
+      {
+        "slot": 30,
+        "name": "birch_stairs",
+        "count": 1
+      },
+      {
+        "slot": 39,
+        "name": "birch_stairs",
+        "count": 1
+      },
+      {
+        "slot": 40,
+        "name": "birch_stairs",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 68,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 76,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 68,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 76,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 69,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 75,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 70,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 71,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 72,
+      "z": -27
+    },
+    "items": [
+      {
+        "slot": 18,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 19,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 28,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 29,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 34,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 35,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 38,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 39,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 40,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 41,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 42,
+        "name": "spruce_log",
+        "count": 5
+      },
+      {
+        "slot": 43,
+        "name": "spruce_log",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 73,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 74,
+      "z": -27
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 70,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 71,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 72,
+      "z": -26
+    },
+    "items": [
+      {
+        "slot": 10,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 13,
+        "name": "stripped_oak_log",
+        "count": 4
+      },
+      {
+        "slot": 19,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 28,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 29,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 38,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 39,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 43,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 44,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 49,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 50,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 51,
+        "name": "stripped_oak_log",
+        "count": 5
+      },
+      {
+        "slot": 52,
+        "name": "stripped_oak_log",
+        "count": 5
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 73,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 74,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 69,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 75,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 68,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 76,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 68,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 76,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 69,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 75,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 70,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 71,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 72,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 73,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 74,
+      "z": -26
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 70,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 71,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 72,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 73,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 74,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 69,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 75,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 68,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 76,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 68,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 76,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 69,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 75,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 70,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 71,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 72,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 73,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 74,
+      "z": -25
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 70,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 71,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 72,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 73,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 75,
+      "y": 74,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 69,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 76,
+      "y": 75,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 68,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 77,
+      "y": 76,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 68,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 79,
+      "y": 76,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 69,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 80,
+      "y": 75,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 70,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 71,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 72,
+      "z": -24
+    },
+    "items": [
+      {
+        "slot": 0,
+        "name": "sandstone",
+        "count": 63
+      }
+    ]
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 73,
+      "z": -24
+    },
+    "items": []
+  },
+  {
+    "position": {
+      "x": 81,
+      "y": 74,
+      "z": -24
+    },
+    "items": []
+  }
+]
