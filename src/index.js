@@ -1,88 +1,101 @@
 const mineflayer = require('mineflayer')
-const { pathfinder, Movements, goals: { GoalBlock } } = require('mineflayer-pathfinder')
+const { pathfinder } = require('mineflayer-pathfinder')
+const { loadConfig } = require('./config')
+const { StorageIndex } = require('./storage')
+const { Worker } = require('./worker')
+const { startWeb } = require('./web')
 
+const cfg = loadConfig()
+const index = new StorageIndex(cfg.dataFile)
+index.load()
+const worker = new Worker(cfg, index)
 
-const { Vec3 } = require('vec3');
+let bot = null
+let status = 'verbindet'
+let reconnectTimer = null
 
-
-const options = {
-  host: 'localhost', // Change this to the ip you want.
-  port: 3000, // Change this to the port you want.
-  username:"Bot"
+function botInfo () {
+  return {
+    status,
+    username: bot?.username || cfg.server.username,
+    server: `${cfg.server.host}:${cfg.server.port}`,
+    pos: bot?.entity ? { x: Math.floor(bot.entity.position.x), y: Math.floor(bot.entity.position.y), z: Math.floor(bot.entity.position.z) } : null
+  }
 }
-const storageoptions ={
-    cords:{start: new Vec3(78,71,-24),offset: -1 ,axes: 0,},
-    size:{corner1:new Vec3(82,68,-24),corner2:new Vec3(74,76,-34)},
-    //size:{corner1:new Vec3(82,76,-24),corner2:new Vec3(74,68,-25)},
-    //size:{x1:82,y1:68,z:-24,x2:74,y2:76,z2:-25},
-    input:{cords:new Vec3(79,71,-22),single:true},
-    output:{cords:new Vec3(77,71,-22),single:false}
-} 
 
-const bot = mineflayer.createBot(options)
-bot.loadPlugin(pathfinder)
+const web = startWeb(cfg, index, worker, botInfo)
 
-module.exports = {bot,storageoptions};
-const { storageData,full_storage_scan,findChestsAndCount,getitems,getAllItemsSorted} = require('./storage.js');
+function setStatus (s) {
+  status = s
+  web.broadcast()
+}
 
-bot.once('spawn', () => {
-  //const defaultMove = new Movements(bot)
-  //bot.pathfinder.setMovements(defaultMove)
-  
-  bot.waitForChunksToLoad().then(()=>{
-        full_storage_scan()
-        
+function connect () {
+  clearTimeout(reconnectTimer)
+  setStatus('verbindet')
+  bot = mineflayer.createBot({
+    host: cfg.server.host,
+    port: cfg.server.port,
+    username: cfg.server.username,
+    auth: cfg.server.auth || 'offline',
+    version: cfg.server.version || false
   })
-  
-})
+  bot.loadPlugin(pathfinder)
+  worker.attach(bot)
 
-bot.on("whisper",(user,messeage,)=>{
-    console.log(messeage)
-    const splitmsg = messeage.split(" ")
-    switch (splitmsg[0]) {
-        case "get":    
-            //getitems(splitmsg[1],Math.min(splitmsg[2],576))
-            getitems(splitmsg[1],Math.min(splitmsg[2],2304))
-            break;
-        case "data":
-            getitems(splitmsg[1],false).then((items)=>{
-                //console.log("Items: "+items.totalCount)
-                bot.chat("/msg "+user + " " + splitmsg[1]+ ": "+ items.totalCount)
-            })
-            break;
-        case "dataall":
-            const sortedItems =getAllItemsSorted()
-            
-            if (sortedItems.length === 0) {
-                bot.chat("/msg "+user+" [Storage] No items found in storage.");
-                break;
-            }
-            bot.chat("/msg "+user+" [Storage] Items sorted by count:");
-            for (const { name, count } of sortedItems) {
-                bot.chat(`/msg ${user} - ${name}: ${count}`);
-            }
-            //console.log(getAllItemsSorted())
-            break;
-        case "fc":
-            full_storage_scan()
-            break;
-        default:
-            break;
+  bot.once('spawn', async () => {
+    worker.log(`Verbunden als ${bot.username}`)
+    setStatus('lädt Chunks')
+    try { await bot.waitForChunksToLoad() } catch {}
+    setStatus('online')
+    await worker.onReady()
+  })
+
+  bot.on('whisper', (user, message) => handleWhisper(user, message))
+  bot.on('kicked', reason => worker.log(`Gekickt: ${typeof reason === 'string' ? reason : JSON.stringify(reason)}`))
+  bot.on('error', err => worker.log(`Fehler: ${err.message}`))
+  bot.on('end', reason => {
+    worker.detach()
+    setStatus('getrennt')
+    worker.log(`Verbindung getrennt (${reason}), neuer Versuch in 10 s`)
+    reconnectTimer = setTimeout(connect, 10000)
+  })
+}
+
+function reply (user, text) {
+  bot.chat(`/msg ${user} ${text}`)
+}
+
+function handleWhisper (user, message) {
+  if (!cfg.owners.length || !cfg.owners.includes(user.toLowerCase())) return
+  const [cmd, a, b] = message.trim().split(/\s+/)
+  try {
+    switch (cmd) {
+      case 'get': {
+        const item = index.aggregate().find(i => i.name === a || i.key === a)
+        if (!item) return reply(user, `${a} ist nicht im Lager`)
+        const amount = b ? parseInt(b, 10) : 1
+        worker.requestItem(item.key, amount)
+        return reply(user, `Hole ${amount}x ${item.displayName}`)
+      }
+      case 'count': {
+        const n = index.aggregate().filter(i => i.name === a).reduce((s, i) => s + i.count, 0)
+        return reply(user, `${a}: ${n}`)
+      }
+      case 'scan':
+        worker.requestScan()
+        return reply(user, 'Scanne das Lager')
+      default:
+        return reply(user, 'Befehle: get <item> [anzahl], count <item>, scan')
     }
-    
+  } catch (err) {
+    reply(user, `Fehler: ${err.message}`)
+  }
+}
+
+process.on('SIGINT', () => {
+  index.saveNow()
+  process.exit(0)
 })
 
-
-
-/*
-
-nur matlist support
-16 ,unstackble kein support
-einlagern
-Tasks
-crafting
-
-
-
-
-*/
+connect()

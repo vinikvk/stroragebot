@@ -1,0 +1,24 @@
+{
+  "server": {
+    "host": "localhost",
+    "port": 25565,
+    "username": "LagerBot",
+    "auth": "offline",
+    "version": "1.21.8"
+  },
+  "storage": {
+    "corner1": [74, 68, -24],
+    "corner2": [82, 76, -34],
+    "containerBlocks": ["chest", "trapped_chest", "barrel"]
+  },
+  "input": [79, 71, -22],
+  "output": [77, 71, -22],
+  "inputPollSeconds": 3,
+  "reach": 4,
+  "defragIdleMinutes": 5,
+  "web": {
+    "host": "127.0.0.1",
+    "port": 8095
+  },
+  "owners": []
+}

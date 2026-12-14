@@ -1,0 +1,219 @@
+:root {
+  --gui: #c6c6c6;
+  --gui-light: #ffffff;
+  --gui-dark: #555555;
+  --gui-edge: #000000;
+  --slot: #8b8b8b;
+  --slot-dark: #373737;
+  --slot-hover: #c5c5c5;
+  --text: #404040;
+  --btn: #6f6f6f;
+  --font: "Minecraftia", "Press Start 2P", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --slot-size: 36px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: #1d1d22 radial-gradient(circle at 30% 20%, #2c2c34, #141418 70%);
+  font-family: var(--font);
+  color: var(--text);
+  font-size: 13px;
+}
+
+/* ---------- Minecraft GUI primitives ---------- */
+.panel {
+  background: var(--gui);
+  border: 2px solid var(--gui-edge);
+  border-radius: 4px;
+  box-shadow: inset 2px 2px 0 var(--gui-light), inset -2px -2px 0 var(--gui-dark);
+  padding: 10px 12px 12px;
+}
+.gui-title { font-size: 13px; font-weight: 700; margin: 0 0 8px; color: var(--text); letter-spacing: .02em; }
+.gui-text { color: var(--text); }
+.sub { font-size: 11px; opacity: .85; }
+
+.mcbtn {
+  font: inherit;
+  font-size: 12px;
+  color: #fff;
+  text-shadow: 1px 1px 0 #3f3f3f;
+  background: var(--btn);
+  border: 2px solid var(--gui-edge);
+  box-shadow: inset 2px 2px 0 #aaaaaa, inset -2px -3px 0 #3a3a3a;
+  padding: 5px 10px 6px;
+  cursor: pointer;
+  min-width: 36px;
+}
+.mcbtn:hover { background: #7f89c4; box-shadow: inset 2px 2px 0 #bcc4f0, inset -2px -3px 0 #4a5290; }
+.mcbtn:active { transform: translateY(1px); }
+.mcbtn:focus-visible, .search:focus-visible, .slot:focus-visible { outline: 2px solid #ffff55; outline-offset: 1px; }
+.mcbtn.primary { background: #3f7a3f; box-shadow: inset 2px 2px 0 #7fc07f, inset -2px -3px 0 #234623; }
+.mcbtn.primary:hover { background: #4f9a4f; }
+
+.search {
+  font: inherit;
+  font-size: 12px;
+  background: #000;
+  color: #fff;
+  border: 2px solid #a0a0a0;
+  border-top-color: #373737;
+  border-left-color: #373737;
+  padding: 5px 7px;
+  min-width: 0;
+}
+
+/* ---------- layout ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: auto minmax(360px, 1fr) 300px;
+  gap: 10px;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 20px;
+  height: 100%;
+}
+.toolbar { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; }
+.icon-btn { width: 36px; height: 36px; padding: 0; font-size: 16px; }
+
+.terminal { display: flex; flex-direction: column; min-height: 0; }
+.term-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.term-head .gui-title { margin: 0; flex: none; }
+.term-head .search { flex: 1; max-width: 320px; margin-left: auto; }
+
+.grid-wrap {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  background: var(--slot-dark);
+  padding: 2px;
+  border: 2px solid var(--slot-dark);
+  border-right-color: #fff;
+  border-bottom-color: #fff;
+  scrollbar-color: #8b8b8b #373737;
+  /* empty-slot pattern, so the area below the last row also looks like AE2 slots */
+  background:
+    linear-gradient(to bottom, var(--slot-dark) 0 2px, transparent 2px 34px, #fff 34px) 2px 2px / var(--slot-size) var(--slot-size),
+    linear-gradient(to right, var(--slot-dark) 0 2px, transparent 2px 34px, #fff 34px) 2px 2px / var(--slot-size) var(--slot-size),
+    var(--slot);
+  background-attachment: local;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, var(--slot-size));
+  gap: 0;
+}
+.grid-wrap { position: relative; }
+.empty { position: absolute; inset: 40% 0 auto; color: #fff; text-shadow: 1px 1px 0 #3f3f3f; text-align: center; pointer-events: none; }
+
+.slot {
+  position: relative;
+  width: var(--slot-size);
+  height: var(--slot-size);
+  background: var(--slot);
+  border: 2px solid;
+  border-color: var(--slot-dark) #fff #fff var(--slot-dark);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  user-select: none;
+  padding: 0;
+}
+.slot:hover { background: var(--slot-hover); }
+.slot.filler { cursor: default; }
+.slot.filler:hover { background: var(--slot); }
+.slot img { width: 32px; height: 32px; image-rendering: pixelated; pointer-events: none; }
+.slot .ph {
+  width: 26px; height: 26px; display: grid; place-items: center;
+  background: #5a5a5a; color: #fff; font-size: 11px; text-shadow: 1px 1px 0 #222; pointer-events: none;
+}
+.slot .cnt {
+  position: absolute; right: 1px; bottom: -1px;
+  color: #fff; font-size: 11px; font-weight: 700; line-height: 1;
+  text-shadow: 1px 1px 0 #3f3f3f; pointer-events: none;
+}
+.slot.glint::after {
+  content: ""; position: absolute; inset: 2px; pointer-events: none; mix-blend-mode: screen;
+  background: linear-gradient(115deg, transparent 30%, rgba(170, 90, 255, .55) 45%, transparent 60%);
+  background-size: 300% 300%;
+  animation: glint 3s linear infinite;
+}
+@keyframes glint { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@media (prefers-reduced-motion: reduce) { .slot.glint::after { animation: none; background-position: 50% 0; } }
+.slot.busy { outline: 2px solid #ffff55; outline-offset: -2px; }
+
+.term-foot { display: flex; align-items: center; gap: 14px; margin-top: 8px; flex-wrap: wrap; }
+.cap { display: flex; align-items: center; gap: 8px; }
+.cap-bar { width: 140px; height: 10px; background: #373737; border: 1px solid #000; }
+.cap-fill { height: 100%; width: 0; background: #3fbf3f; transition: width .3s; }
+.cap-fill.warn { background: #e0c020; }
+.cap-fill.full { background: #d23c3c; }
+.hint { font-size: 11px; opacity: .8; margin-left: auto; }
+
+/* ---------- side ---------- */
+.side { display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+.bot-row { display: flex; align-items: center; gap: 8px; }
+.dot { width: 10px; height: 10px; border: 1px solid #000; background: #888; flex: none; }
+.dot.on { background: #3fdf3f; }
+.dot.off { background: #df3f3f; }
+.dot.wait { background: #e0c020; }
+
+.jobs-panel { flex: 1; min-height: 140px; display: flex; flex-direction: column; }
+.jobs, .log { list-style: none; margin: 0; padding: 0; overflow-y: auto; }
+.jobs { flex: 1; }
+.jobs li {
+  background: var(--slot); border: 2px solid; border-color: var(--slot-dark) #fff #fff var(--slot-dark);
+  padding: 5px 6px; margin-bottom: 4px; color: #fff; text-shadow: 1px 1px 0 #3f3f3f; font-size: 12px;
+}
+.jobs .row { display: flex; gap: 6px; align-items: center; }
+.jobs .lbl { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jobs .st { font-size: 10px; padding: 1px 4px; background: #555; text-shadow: none; }
+.jobs .st.running { background: #2a6fdb; }
+.jobs .st.done { background: #2e8b2e; }
+.jobs .st.failed { background: #b53030; }
+.jobs .st.cancelled { background: #6a6a6a; }
+.jobs .x { font: inherit; font-size: 11px; background: none; border: 0; color: #fff; cursor: pointer; padding: 0 2px; }
+.jobs .msg { font-size: 11px; margin-top: 3px; opacity: .95; }
+.jobs .bar { height: 4px; background: #373737; margin-top: 4px; }
+.jobs .bar > div { height: 100%; background: #3fbf3f; }
+.jobs .none { background: none; border: 0; color: var(--text); text-shadow: none; }
+
+.log-panel { max-height: 220px; display: flex; flex-direction: column; }
+.log { font-size: 11px; flex: 1; }
+.log li { padding: 2px 0; border-bottom: 1px solid #b0b0b0; }
+.log time { opacity: .7; margin-right: 6px; }
+
+/* ---------- tooltip (vanilla style) ---------- */
+.tooltip {
+  position: fixed; z-index: 50; pointer-events: none;
+  background: rgba(16, 0, 16, .94);
+  border: 2px solid #100010;
+  box-shadow: inset 0 0 0 1px #5000ff, inset 0 0 0 2px #28007f;
+  padding: 6px 8px; color: #aaa; font-size: 12px; line-height: 1.45; max-width: 320px;
+  text-shadow: 1px 1px 0 #2a2a2a;
+}
+.tooltip .t-name { color: #fff; }
+.tooltip .t-name.ench { color: #55ffff; }
+.tooltip .t-name.custom { font-style: italic; }
+.tooltip .t-ench { color: #aaa; }
+.tooltip .t-id { color: #555; }
+
+/* ---------- dialog ---------- */
+.modal { position: fixed; inset: 0; background: rgba(0, 0, 0, .55); display: grid; place-items: center; z-index: 40; }
+.modal[hidden] { display: none; }
+.dialog { width: 340px; display: flex; flex-direction: column; gap: 8px; }
+.dlg-item { display: flex; gap: 10px; align-items: center; }
+.slot.big { cursor: default; }
+.dlg-name { font-weight: 700; }
+.dlg-row { display: flex; gap: 4px; }
+.dlg-row .mcbtn { flex: 1; padding-left: 4px; padding-right: 4px; }
+.dlg-row.end { margin-top: 4px; }
+.amount { font-size: 16px; text-align: center; }
+.error { color: #b00; font-size: 12px; }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: auto 1fr; height: auto; }
+  .side { grid-column: 1 / -1; }
+  .terminal { min-height: 60vh; }
+  .hint { display: none; }
+}

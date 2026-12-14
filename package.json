@@ -1,0 +1,27 @@
+{
+  "name": "storagebot",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vinikvk/stroragebot.git"
+  },
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/vinikvk/stroragebot/issues"
+  },
+  "homepage": "https://github.com/vinikvk/stroragebot#readme",
+  "description": "Automatisiertes Kistenlager-Bot (Mineflayer) mit AE2-artiger Web-UI",
+  "dependencies": {
+    "express": "^5.3.0",
+    "minecraft-assets": "^1.19.0",
+    "mineflayer": "^4.39.1",
+    "mineflayer-pathfinder": "^2.4.5",
+    "vec3": "^0.2.0",
+    "ws": "^8.23.2"
+  },
+  "private": true
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ME-Terminal · Lager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+  <div class="toolbar" aria-label="Terminal-Einstellungen">
+    <button class="mcbtn icon-btn" id="sortBy" title="Sortieren nach"></button>
+    <button class="mcbtn icon-btn" id="sortDir" title="Sortierrichtung"></button>
+    <button class="mcbtn icon-btn" id="btnScan" title="Lager komplett neu scannen">⟳</button>
+    <button class="mcbtn icon-btn" id="btnDefrag" title="Lager aufräumen: Stacks zusammenlegen, Sorten bündeln">▦</button>
+    <button class="mcbtn icon-btn" id="btnImport" title="Eingabekiste jetzt leeren">⇩</button>
+  </div>
+
+  <main class="panel terminal">
+    <header class="term-head">
+      <h1 class="gui-title">ME-Terminal</h1>
+      <input id="search" class="search" type="text" placeholder="Suchen…" autocomplete="off" spellcheck="false" aria-label="Items suchen">
+    </header>
+    <div class="grid-wrap">
+      <div id="grid" class="grid" role="grid" aria-label="Items im Lager"></div>
+      <div id="empty" class="empty" hidden>Keine Items gefunden</div>
+    </div>
+    <footer class="term-foot">
+      <div class="cap">
+        <div class="cap-bar"><div id="capFill" class="cap-fill"></div></div>
+        <span id="capText" class="gui-text"></span>
+      </div>
+      <span class="hint gui-text">Klick: Anzahl wählen · Shift+Klick: 1 Stack · Rechtsklick: 1 Stück</span>
+    </footer>
+  </main>
+
+  <aside class="side">
+    <section class="panel">
+      <h2 class="gui-title">Bot</h2>
+      <div class="bot-row"><span id="botDot" class="dot"></span><span id="botText" class="gui-text"></span></div>
+      <div id="botPos" class="gui-text sub"></div>
+    </section>
+    <section class="panel jobs-panel">
+      <h2 class="gui-title">Aufträge</h2>
+      <ul id="jobs" class="jobs"></ul>
+    </section>
+    <section class="panel log-panel">
+      <h2 class="gui-title">Protokoll</h2>
+      <ul id="log" class="log"></ul>
+    </section>
+  </aside>
+</div>
+
+<div id="tooltip" class="tooltip" hidden></div>
+
+<div id="dialog" class="modal" hidden>
+  <div class="panel dialog" role="dialog" aria-modal="true" aria-labelledby="dlgTitle">
+    <h2 id="dlgTitle" class="gui-title">Anzahl anfordern</h2>
+    <div class="dlg-item">
+      <div class="slot big"><img id="dlgIcon" alt=""></div>
+      <div>
+        <div id="dlgName" class="dlg-name"></div>
+        <div id="dlgAvail" class="gui-text sub"></div>
+      </div>
+    </div>
+    <div class="dlg-row">
+      <button class="mcbtn" data-add="1">+1</button><button class="mcbtn" data-add="10">+10</button><button class="mcbtn" data-add="100">+100</button><button class="mcbtn" data-add="1000">+1000</button>
+    </div>
+    <input id="dlgAmount" class="search amount" type="number" min="1" step="1" aria-label="Anzahl">
+    <div class="dlg-row">
+      <button class="mcbtn" data-add="-1">-1</button><button class="mcbtn" data-add="-10">-10</button><button class="mcbtn" data-add="-100">-100</button><button class="mcbtn" data-add="-1000">-1000</button>
+    </div>
+    <div class="dlg-row">
+      <button class="mcbtn" id="dlgStack">1 Stack</button><button class="mcbtn" id="dlgAll">Alles</button>
+    </div>
+    <div class="dlg-row end">
+      <button class="mcbtn" id="dlgCancel">Abbrechen</button><button class="mcbtn primary" id="dlgOk">Anfordern</button>
+    </div>
+    <div id="dlgError" class="error" hidden></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
